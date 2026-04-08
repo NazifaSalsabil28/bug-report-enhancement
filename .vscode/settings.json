@@ -1,0 +1,17 @@
+{
+  "python.defaultInterpreterPath": "${workspaceFolder}/bug-env/Scripts/python.exe",
+  "python.terminal.activateEnvironment": true,
+  "terminal.integrated.profiles.windows": {
+    "PowerShell (bug-env)": {
+      "source": "PowerShell",
+      "args": [
+        "-NoExit",
+        "-ExecutionPolicy",
+        "Bypass",
+        "-Command",
+        ". \"${workspaceFolder}\\bug-env\\Scripts\\Activate.ps1\""
+      ]
+    }
+  },
+  "terminal.integrated.defaultProfile.windows": "PowerShell (bug-env)"
+}
